@@ -1,0 +1,95 @@
+name: "NIST Generative AI Profile (AI-600-1)"
+weight: 30
+categories:
+  content_safety:
+    name: "Content Generation Safety"
+    checks:
+      - id: "genai_safe_1"
+        title: "Content Filtering"
+        description: "Content filtering mechanisms implemented to prevent harmful outputs"
+        points: 7
+        critical: true
+        
+      - id: "genai_safe_2"
+        title: "Bias Mitigation"
+        description: "Measures to identify and mitigate bias in generated content"
+        points: 6
+        
+      - id: "genai_safe_3"
+        title: "Harmful Content Detection"
+        description: "Systems to detect and prevent generation of harmful or inappropriate content"
+        points: 6
+
+  transparency:
+    name: "Transparency and Explainability"
+    checks:
+      - id: "genai_trans_1"
+        title: "AI-Generated Content Labeling"
+        description: "Clear labeling when content is AI-generated"
+        points: 5
+        
+      - id: "genai_trans_2"
+        title: "Model Provenance"
+        description: "Documentation of model training data sources and methodologies"
+        points: 4
+        
+      - id: "genai_trans_3"
+        title: "Output Explanation"
+        description: "Capability to explain reasoning behind AI-generated outputs"
+        points: 5
+
+  security:
+    name: "Security and Robustness"
+    checks:
+      - id: "genai_sec_1"
+        title: "Prompt Injection Protection"
+        description: "Protections against prompt injection and manipulation attacks"
+        points: 7
+        critical: true
+        
+      - id: "genai_sec_2"
+        title: "Data Poisoning Defense"
+        description: "Measures to detect and prevent data poisoning attacks"
+        points: 6
+        
+      - id: "genai_sec_3"
+        title: "Model Security"
+        description: "Security measures for model storage, access, and deployment"
+        points: 5
+
+  data_governance:
+    name: "Data Governance for GenAI"
+    checks:
+      - id: "genai_data_1"
+        title: "Training Data Governance"
+        description: "Clear governance over training data sources and quality"
+        points: 6
+        
+      - id: "genai_data_2"
+        title: "Data Privacy Protection"
+        description: "Measures to prevent generation of private or sensitive information"
+        points: 7
+        critical: true
+        
+      - id: "genai_data_3"
+        title: "Data Retention Policy"
+        description: "Clear policies on retention and deletion of training and inference data"
+        points: 4
+
+  monitoring:
+    name: "Monitoring and Evaluation"
+    checks:
+      - id: "genai_mon_1"
+        title: "Output Quality Monitoring"
+        description: "Ongoing monitoring of output quality and accuracy"
+        points: 5
+        
+      - id: "genai_mon_2"
+        title: "Usage Analytics"
+        description: "Analytics on model usage patterns and potential misuse"
+        points: 4
+        
+      - id: "genai_mon_3"
+        title: "Feedback Loop"
+        description: "Mechanisms for incorporating user feedback to improve model performance"
+        points: 4

@@ -1,0 +1,50 @@
+# HillGuard Development Rules
+
+## Code Quality Standards
+- Use TypeScript strict mode with proper type annotations
+- Follow Next.js 14 App Router patterns
+- Use ESLint + Prettier for formatting consistency
+- Prefer functional components with proper error boundaries
+- Use Zod for runtime validation on API boundaries
+
+## Architecture Principles
+- Keep components small and focused (single responsibility)
+- Use proper separation of concerns (lib/ for business logic)
+- Implement graceful error handling and loading states
+- Follow REST conventions for API routes
+- Use Prisma best practices for database operations
+
+## UI/UX Guidelines
+- Use shadcn/ui components for consistency
+- Follow accessibility standards (WCAG 2.1 AA)
+- Implement responsive design with Tailwind
+- Use semantic HTML and proper ARIA labels
+- Keep interface professional and government-appropriate
+
+## Security & Data Handling
+- Validate all inputs with Zod schemas
+- Sanitize user uploads and external API responses
+- Use environment variables for sensitive configuration
+- Implement proper error messages (no stack traces in production)
+- Follow principle of least privilege for data access
+
+## Testing Requirements
+- Write unit tests for all business logic functions
+- Test edge cases and error conditions
+- Use meaningful test descriptions
+- Mock external API calls in tests
+- Maintain test coverage above 80% for critical paths
+
+## Performance
+- Optimize bundle size (tree shaking, dynamic imports)
+- Use React Query for API state management
+- Implement proper loading states and skeleton UIs
+- Optimize PDF generation for reasonable file sizes
+- Cache static data where appropriate
+
+## Documentation
+- Keep code self-documenting with clear variable names
+- Add JSDoc comments for complex functions
+- Update PLAN.md and TODO.md on major changes
+- Include setup instructions in README
+- Document API endpoints and expected payloads

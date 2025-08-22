@@ -1,0 +1,74 @@
+name: "NIST AI Risk Management Framework (AI RMF 1.0)"
+weight: 30
+categories:
+  govern:
+    name: "GOVERN - Organizational AI Risk Management"
+    checks:
+      - id: "nist_gov_1"
+        title: "AI Risk Management Strategy"
+        description: "Organization has documented AI risk management strategy and policies"
+        points: 6
+        
+      - id: "nist_gov_2"
+        title: "Stakeholder Engagement"
+        description: "Regular engagement with stakeholders on AI risks and impacts"
+        points: 4
+        
+      - id: "nist_gov_3"
+        title: "Risk Tolerance Definition"
+        description: "Clear definition of organizational AI risk tolerance levels"
+        points: 5
+
+  map:
+    name: "MAP - AI Risk Context and Characterization"
+    checks:
+      - id: "nist_map_1"
+        title: "AI System Context Mapping"
+        description: "AI system context, intended use, and stakeholders clearly mapped"
+        points: 6
+        
+      - id: "nist_map_2"
+        title: "Risk Categories Identification"
+        description: "Relevant AI risk categories and sources identified and documented"
+        points: 5
+        
+      - id: "nist_map_3"
+        title: "Impact Assessment"
+        description: "Potential positive and negative impacts of AI system assessed"
+        points: 6
+
+  measure:
+    name: "MEASURE - AI Risk Analysis and Synthesis"
+    checks:
+      - id: "nist_meas_1"
+        title: "Risk Measurement Methods"
+        description: "Appropriate methods for measuring AI risks implemented"
+        points: 5
+        
+      - id: "nist_meas_2"
+        title: "Performance Metrics"
+        description: "AI system performance metrics defined and tracked"
+        points: 5
+        
+      - id: "nist_meas_3"
+        title: "Risk Monitoring"
+        description: "Continuous monitoring of AI risks and performance implemented"
+        points: 6
+
+  manage:
+    name: "MANAGE - AI Risk Response and Monitoring"
+    checks:
+      - id: "nist_man_1"
+        title: "Risk Response Plan"
+        description: "Documented plan for responding to identified AI risks"
+        points: 6
+        
+      - id: "nist_man_2"
+        title: "Incident Response"
+        description: "AI incident response procedures established and tested"
+        points: 5
+        
+      - id: "nist_man_3"
+        title: "Third-Party Risk Management"
+        description: "Processes for managing AI risks from third-party vendors"
+        points: 4

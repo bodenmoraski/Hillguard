@@ -1,0 +1,60 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Submission {
+  id          String   @id @default(cuid())
+  toolName    String
+  description String
+  intendedUse String
+  dataSensitivity String
+  modelProvider String?
+  redTeamEvidence String?
+  contactEmail String
+  attachments String? // JSON string for attachments
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  scorecard   Scorecard?
+  
+  @@map("submissions")
+}
+
+model Scorecard {
+  id             String   @id @default(cuid())
+  submissionId   String   @unique
+  score          Int      // 0-100
+  level          String   // "Pass" or "Flag"
+  mitigations    String   // JSON string of mitigation array
+  policyMapping  String   // JSON string of OMB/NIST compliance details
+  congressContext String  // JSON string of congressional references
+  govinfoContext String   // JSON string of GovInfo citations
+  createdAt      DateTime @default(now())
+  
+  submission     Submission @relation(fields: [submissionId], references: [id], onDelete: Cascade)
+  sourceLinks    SourceLink[]
+  
+  @@map("scorecards")
+}
+
+model SourceLink {
+  id          String @id @default(cuid())
+  scorecardId String
+  type        String // "congress" or "govinfo"
+  title       String
+  url         String
+  summary     String?
+  date        String?
+  
+  scorecard   Scorecard @relation(fields: [scorecardId], references: [id], onDelete: Cascade)
+  
+  @@map("source_links")
+}

@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "billId": "hr3843-118",
+      "title": "Creating Helpful Incentives to Produce Semiconductors (CHIPS) for America Act",
+      "summary": "Establishes programs and incentives to support domestic semiconductor manufacturing and research, including provisions for AI chip development oversight.",
+      "subjects": ["Technology", "Manufacturing", "Research and Development", "Artificial Intelligence"],
+      "committees": ["House Committee on Science, Space, and Technology", "House Committee on Energy and Commerce"],
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3843"
+    },
+    {
+      "billId": "s2744-118", 
+      "title": "Artificial Intelligence Research, Innovation, and Accountability Act",
+      "summary": "Requires federal agencies to assess AI systems for bias, establish AI governance frameworks, and ensure transparency in AI procurement processes.",
+      "subjects": ["Artificial Intelligence", "Government Operations", "Technology Policy", "Civil Rights"],
+      "committees": ["Senate Committee on Commerce, Science, and Transportation", "Senate Committee on Homeland Security and Governmental Affairs"],
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2744"
+    },
+    {
+      "billId": "hr6573-118",
+      "title": "Algorithm Accountability Act",
+      "summary": "Directs the Federal Trade Commission to require impact assessments for automated decision systems that pose high risk to consumers.",
+      "subjects": ["Consumer Protection", "Technology", "Federal Trade Commission", "Algorithmic Accountability"],
+      "committees": ["House Committee on Energy and Commerce"],
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6573"
+    },
+    {
+      "billId": "s3312-118",
+      "title": "Federal AI Risk Management Act",
+      "summary": "Establishes risk management requirements for federal agency use of AI systems, including mandatory impact assessments and oversight mechanisms.",
+      "subjects": ["Government Operations", "Risk Management", "Artificial Intelligence", "Federal Agencies"],
+      "committees": ["Senate Committee on Homeland Security and Governmental Affairs"],
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3312"
+    },
+    {
+      "billId": "hr4223-118",
+      "title": "Protecting Workers from AI Act",
+      "summary": "Addresses the impact of artificial intelligence on workers and establishes protections for employees affected by AI-driven automation.",
+      "subjects": ["Labor and Employment", "Artificial Intelligence", "Worker Protection", "Technology"],
+      "committees": ["House Committee on Education and Labor"],
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4223"
+    }
+  ],
+  "meta": {
+    "total": 5,
+    "source": "stub_data",
+    "lastUpdated": "2024-01-15"
+  }
+}

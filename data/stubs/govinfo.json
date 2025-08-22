@@ -1,0 +1,44 @@
+{
+  "results": [
+    {
+      "title": "Artificial Intelligence and the Future of Work: Hearing before the Committee on Homeland Security and Governmental Affairs",
+      "date": "2024-03-15",
+      "collection": "CHRG",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg54789/html/CHRG-118shrg54789.htm",
+      "summary": "Congressional hearing examining the impact of AI on federal workforce and the need for updated procurement guidelines."
+    },
+    {
+      "title": "Implementation of AI Risk Management Frameworks in Federal Agencies",
+      "date": "2024-02-28", 
+      "collection": "CREC",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-02-28/html/CREC-2024-02-28-pt1-PgS1234.htm",
+      "summary": "Congressional Record entry discussing federal implementation of NIST AI Risk Management Framework and OMB guidance."
+    },
+    {
+      "title": "Senate Committee Report on AI Governance and Oversight",
+      "date": "2024-01-20",
+      "collection": "CRPT",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-118srpt45/html/CRPT-118srpt45.htm",
+      "summary": "Committee report examining current state of AI governance in federal agencies and recommendations for improvement."
+    },
+    {
+      "title": "Hearing on Federal AI Procurement Standards and Best Practices",
+      "date": "2023-11-30",
+      "collection": "CHRG", 
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg52341/html/CHRG-118shrg52341.htm",
+      "summary": "House hearing on establishing standardized AI procurement processes across federal agencies."
+    },
+    {
+      "title": "Congressional Briefing: OMB AI Guidance Implementation Status",
+      "date": "2023-12-14",
+      "collection": "CREC",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-12-14/html/CREC-2023-12-14-pt1-PgH8975.htm", 
+      "summary": "Congressional Record documenting agency progress on implementing OMB M-24-10 AI governance requirements."
+    }
+  ],
+  "meta": {
+    "total": 5,
+    "source": "stub_data",
+    "lastUpdated": "2024-01-15"
+  }
+}

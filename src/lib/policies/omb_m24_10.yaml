@@ -1,0 +1,81 @@
+name: "OMB M-24-10 - Advancing Governance, Innovation, and Risk Management for Agency Use of AI"
+weight: 40
+categories:
+  governance:
+    name: "Governance Requirements"
+    checks:
+      - id: "omb_gov_1"
+        title: "Chief AI Officer Designation"
+        description: "Agency has designated a Chief AI Officer for AI governance oversight"
+        points: 5
+        
+      - id: "omb_gov_2" 
+        title: "AI Governance Board"
+        description: "Agency has established an AI Governance Board with cross-functional representation"
+        points: 4
+        
+      - id: "omb_gov_3"
+        title: "Safety/Rights Impact Assessment"
+        description: "Safety-impacting and rights-impacting AI systems have been properly identified and assessed"
+        points: 8
+        critical: true
+
+  inventory:
+    name: "AI Inventory Management"
+    checks:
+      - id: "omb_inv_1"
+        title: "AI System Inventory"
+        description: "Agency maintains a comprehensive inventory of AI systems in use"
+        points: 6
+        
+      - id: "omb_inv_2"
+        title: "Public AI Inventory"
+        description: "Public-facing AI inventory is maintained and updated quarterly"
+        points: 4
+
+  oversight:
+    name: "Human Oversight Requirements"
+    checks:
+      - id: "omb_over_1"
+        title: "Human Oversight Plan"
+        description: "Documented plan for meaningful human oversight of AI decision-making"
+        points: 7
+        critical: true
+        
+      - id: "omb_over_2"
+        title: "Human Review Process"
+        description: "Process for human review of AI outputs before implementation"
+        points: 6
+
+  evaluation:
+    name: "Testing and Evaluation"
+    checks:
+      - id: "omb_eval_1"
+        title: "Performance Monitoring"
+        description: "Ongoing performance monitoring and evaluation framework established"
+        points: 5
+        
+      - id: "omb_eval_2"
+        title: "Red Team Evidence"
+        description: "Evidence of red team testing or adversarial evaluation provided"
+        points: 7
+        critical: true
+        
+      - id: "omb_eval_3"
+        title: "Bias Assessment"
+        description: "Assessment for algorithmic bias and fairness conducted"
+        points: 6
+
+  data:
+    name: "Data Management and Privacy"
+    checks:
+      - id: "omb_data_1"
+        title: "Data Quality Standards"
+        description: "Data quality and lineage standards documented and implemented"
+        points: 5
+        
+      - id: "omb_data_2"
+        title: "Privacy Impact Assessment"
+        description: "Privacy Impact Assessment conducted for personal data processing"
+        points: 6
+        critical: true
